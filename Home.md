@@ -1,2 +1,2 @@
-IoT qurilmalari orqali issiqxoha kompleksini avtomatlashtirish
+IoT qurilmalari orqali issiqhona kompleksini avtomatlashtirish
 
